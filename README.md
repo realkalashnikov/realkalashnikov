@@ -27,18 +27,31 @@ Desenvolvedor full stack no Rio de Janeiro. Comecei criando bots para Discord; h
 
 **Para experimentar** · No <img src="./assets/ia/colab.svg" alt="" width="21" height="21"> [Google Colab](https://colab.google/), rodo notebooks Python e uso GPU quando o experimento pede.
 
-## Trabalho e formação
+## Experiência profissional
 
 <picture>
-  <source media="(max-width: 900px)" srcset="./assets/trajetoria-mobile.webp">
-  <img src="./assets/trajetoria.webp" alt="Fotos institucionais: profissional no arquivo da Iron Mountain, caminhão-pipa da Água Maremar e equipe brasileira da Wadhwani Foundation no EmpowerEdu 2024.">
+  <source media="(max-width: 680px)" srcset="./assets/experiencia-mobile.webp">
+  <img src="./assets/experiencia.webp" alt="Fotos institucionais: profissional no arquivo da Iron Mountain e caminhão-pipa da Água Maremar.">
 </picture>
 
-**Iron Mountain** · Sou jovem aprendiz administrativo pelo ESPRO. Organizo documentos e acompanho registros.
+**Iron Mountain — Jovem aprendiz administrativo (atual).** Desde novembro de 2026, trabalho na área administrativa pelo ESPRO. Organizo documentos e acompanho registros.
 
-**Água Maremar** · Como desenvolvedor autônomo, criei o [sistema de entregas](https://rafaelsilva.vercel.app/#apresentacao): o motorista registra em campo e o escritório confirma ou contesta.
+**Água Maremar — Desenvolvedor de software autônomo.** De fevereiro de 2025 a fevereiro de 2026, desenvolvi o [sistema de entregas](https://rafaelsilva.vercel.app/#apresentacao): o motorista registra a entrega em campo e o escritório confirma ou contesta.
 
-**Wadhwani Foundation** · Concluí as formações *Comunicação online e segurança de dados* e *Autoapresentação*. [Ver certificados no LinkedIn](https://www.linkedin.com/in/rafael-da-silva-4253b1307/details/certifications/).
+## Formação escolar
+
+**Colégio Estadual Sargento Wolff** — Ensino médio.
+
+## Cursos complementares com certificado
+
+**Wadhwani Foundation** · Novembro de 2026
+
+- Comunicação online e segurança de dados
+- Autoapresentação
+
+[Ver os dois certificados no LinkedIn](https://www.linkedin.com/in/rafael-da-silva-4253b1307/details/certifications/)
+
+<img src="./assets/wadhwani-foundation.webp" width="320" alt="Foto institucional: equipe brasileira da Wadhwani Foundation no EmpowerEdu 2024.">
 
 ## Código aberto
 
