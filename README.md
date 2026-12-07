@@ -1,50 +1,39 @@
-<h2>Rafael Silva</h2>
+# Rafael da Silva
 
-<p>
-  Desenvolvedor focado em Node.js e TypeScript, comecei criando bots pra Discord e fui ficando viciado nisso.<br/>
-  Hoje em dia faço de tudo um pouco: automação, backend, APIs e tô migrando cada vez mais pro web dev.
-</p>
+Desenvolvedor full stack no Rio de Janeiro. Comecei criando bots para Discord; hoje faço sites e sistemas para pequenos negócios.
 
----
+[Portfólio](https://rafaelsilva.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/rafael-da-silva-4253b1307/) · [E-mail](mailto:rafaeldasilvadeveloper@gmail.com)
 
-**Stack que uso:**
+## Linguagens e ferramentas
 
-<div>
+<picture>
+  <source media="(max-width: 900px)" srcset="./assets/stack-mobile.svg">
+  <img src="./assets/stack.svg" alt="Linguagens: TypeScript, JavaScript e Python. Ferramentas: Node.js, React e Next.js.">
+</picture>
 
-![TypeScript](https://img.shields.io/badge/-TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+## Projetos em destaque
 
-</div>
+<a href="https://rafaelsilva.vercel.app/#apresentacao"><picture><source media="(max-width: 680px)" srcset="./apresentacao-mobile.png"><img src="./apresentacao.png" alt="Assistir a Do papel à tela: Nosso Mês e Água Maremar, em 49 segundos."></picture></a>
 
-**Onde passo mais tempo:**
+**[Nosso Mês](https://nosso-mes-portfolio.vercel.app/)** — A conta de luz lá de casa virou um app em TypeScript. Se a minha parte era R$ 100 e já paguei R$ 40, ele mostra os R$ 60 que faltam sem mudar o combinado.
 
-- Bots pra Discord, desde comandos simples até sistemas inteiros com banco de dados, filas e permissões
-- APIs REST com Node.js/Fastify/Express
-- Explorando React Native e Kotlin
+**[Transcribe Studio](https://github.com/realkalashnikov/transcribe)** — Uso Python para transcrever áudio no próprio computador. Um clique na frase leva ao minuto exato da gravação.
 
----
+## Trabalho e formação
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=realkalashnikov&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=realkalashnikov&layout=compact&langs_count=7&theme=tokyonight"/>
-</div>
+<picture>
+  <source media="(max-width: 900px)" srcset="./assets/trajetoria-mobile.webp">
+  <img src="./assets/trajetoria.webp" alt="Fotos institucionais: profissional no arquivo da Iron Mountain, caminhão-pipa da Água Maremar e equipe brasileira da Wadhwani Foundation no EmpowerEdu 2024.">
+</picture>
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=realkalashnikov&theme=tokyonight" alt="GitHub Streak" />
-</div>
+**Iron Mountain** · Sou jovem aprendiz administrativo pelo ESPRO. Organizo documentos e acompanho registros.
 
----
+**Água Maremar** · Como desenvolvedor autônomo, criei o [sistema de entregas](https://rafaelsilva.vercel.app/#apresentacao): o motorista registra em campo e o escritório confirma ou contesta.
 
-**Contato:**
+**Wadhwani Foundation** · Concluí as formações *Comunicação online e segurança de dados* e *Autoapresentação*. [Ver certificados no LinkedIn](https://www.linkedin.com/in/rafael-da-silva-4253b1307/details/certifications/).
 
-[![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rafaeldasilvadeveloper@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafael-silva-4253b1307/)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/realkalashnikov)
+## Código aberto
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=realkalashnikov&color=0ea5e9&style=for-the-badge" alt="Profile views" />
-</div>
+Também mantenho clientes TypeScript para três APIs de música: [Last.fm](https://github.com/rafael-packages/lastfm.ts), [Deezer](https://github.com/rafael-packages/deezer.ts) e [Spotify](https://github.com/rafael-packages/spotify.ts).
+
+[Fontes das fotos e dos ícones](./assets/CREDITOS.md)
