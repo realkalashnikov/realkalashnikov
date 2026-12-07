@@ -19,6 +19,14 @@ Desenvolvedor full stack no Rio de Janeiro. Comecei criando bots para Discord; h
 
 **[Transcribe Studio](https://github.com/realkalashnikov/transcribe)** — Uso Python para transcrever áudio no próprio computador. Um clique na frase leva ao minuto exato da gravação.
 
+## IA no meu fluxo de trabalho
+
+**Para programar** · <img src="./assets/ia/claude.svg" alt="" width="21" height="21"> [Claude](https://claude.ai/), <img src="./assets/ia/codex.svg" alt="" width="21" height="21"> [Codex](https://openai.com/codex/) e <img src="./assets/ia/antigravity.svg" alt="" width="21" height="21"> [Google Antigravity](https://antigravity.google/) me ajudam a explorar soluções e revisar código.
+
+**Para pesquisar** · Com o <img src="./assets/ia/notebooklm.svg" alt="" width="21" height="21"> [Gemini Notebook (NotebookLM)](https://notebook.google/), reúno referências e consulto os trechos que sustentam cada resposta.
+
+**Para experimentar** · No <img src="./assets/ia/colab.svg" alt="" width="21" height="21"> [Google Colab](https://colab.google/), rodo notebooks Python e uso GPU quando o experimento pede.
+
 ## Trabalho e formação
 
 <picture>
