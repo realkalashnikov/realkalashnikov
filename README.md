@@ -1,6 +1,6 @@
 # Rafael da Silva
 
-Desenvolvedor full stack no Rio de Janeiro. Comecei criando bots para Discord; hoje faço sites e sistemas para pequenos negócios.
+👋 Sou desenvolvedor full stack no Rio de Janeiro. Comecei criando bots para Discord; hoje faço sites e sistemas para pequenos negócios.
 
 [Portfólio](https://rafaelsilva.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/rafael-da-silva-4253b1307/) · [E-mail](mailto:rafaeldasilvadeveloper@gmail.com)
 
@@ -55,6 +55,6 @@ Desenvolvedor full stack no Rio de Janeiro. Comecei criando bots para Discord; h
 
 ## Código aberto
 
-Também mantenho clientes TypeScript para três APIs de música: [Last.fm](https://github.com/rafael-packages/lastfm.ts), [Deezer](https://github.com/rafael-packages/deezer.ts) e [Spotify](https://github.com/rafael-packages/spotify.ts).
+🎧 Também mantenho clientes TypeScript para três APIs de música: [Last.fm](https://github.com/rafael-packages/lastfm.ts), [Deezer](https://github.com/rafael-packages/deezer.ts) e [Spotify](https://github.com/rafael-packages/spotify.ts).
 
 [Fontes das fotos e dos ícones](./assets/CREDITOS.md)
